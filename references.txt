@@ -1,0 +1,13 @@
+CTIA (2026). 2026 Annual Survey Highlights, reported by Telco Magazine. https://telcomagazine.com/news/ctia-us-wireless-data-use-up-20-yoy-in-2025
+CTIA (2025). 2025 Annual Survey Highlights. https://mma.prnewswire.com/media/2767258/2025_Annual_Survey_Highlights.pdf
+Light Reading (2026). Inflation mostly skipped the wireless bill. https://lightreading.com/wireless/inflation-mostly-skipped-the-wireless-bill
+PhoneArena (2025). AT&T Q3 2025 postpaid phone churn. https://www.phonearena.com/news/hidden-in-its-q3-report-is-news-that-could-lead-to-big-problems-at-t_id175350
+RCR Wireless (2025). Verizon Q3 earnings steady. https://rcrwireless.com/20251029/business/verizon-q3-earnings
+S&P Global Market Intelligence (2025). New Verizon CEO focuses on customer retention amid wireless subscriber churn. https://www.spglobal.com/market-intelligence/en/news-insights/articles/2025/10/new-verizon-ceo-focuses-on-customer-retention-amid-wireless-subscriber-churn-94413353
+Gallo, A. (2014). The Value of Keeping the Right Customers. Harvard Business Review. https://hbr.org/2014/10/the-value-of-keeping-the-right-customers
+PhoneArena (2025). The average phone upgrade cycle now extends beyond 42 months, according to Verizon CFO. https://www.phonearena.com/news/verizon-cfo-phone-upgrade-42-months_id168233
+J.D. Power (2025). U.S. Wireless Carrier Satisfaction Study. https://www.jdpower.com/business/press-releases/2025-us-wireless-carrier-satisfaction-study
+Ke, G. et al. (2017). LightGBM: A Highly Efficient Gradient Boosting Decision Tree. NeurIPS. https://papers.nips.cc/paper/6907-lightgbm-a-highly-efficient-gradient-boosting-decision-tree
+Chen, T. & Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System. KDD. https://arxiv.org/abs/1603.02754
+Lundberg, S. & Lee, S.-I. (2017). A Unified Approach to Interpreting Model Predictions (SHAP). NeurIPS. https://arxiv.org/abs/1705.07874
+Matsuo-Iwasawa Lab, University of Tokyo (2026). GCI World Final Assignment tutorial notebook and Practical Guide & Examples (decile chart and break-even framing adapted).
